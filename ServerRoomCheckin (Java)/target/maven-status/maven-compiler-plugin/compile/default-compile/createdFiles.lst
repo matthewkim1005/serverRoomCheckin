@@ -1,0 +1,9 @@
+com\company\checkin\CheckInService.class
+com\company\checkin\CheckInDao$CheckInRecord.class
+com\company\checkin\Db.class
+com\company\checkin\Ui.class
+com\company\checkin\ServerRoomCheckDao$ServerRoomCheckRecord.class
+com\company\checkin\CheckInDao.class
+com\company\checkin\App.class
+com\company\checkin\ServerRoomCheckService.class
+com\company\checkin\ServerRoomCheckDao.class
